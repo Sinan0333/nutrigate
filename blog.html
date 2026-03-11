@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.nutrigate.in/blog by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 11 Mar 2026 07:09:03 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Expert insights on nutrition, PCOD management, weight loss, diabetes care, and wellness tips from Nutrigate&#039;s certified nutritionists.">
+    <title>Blog - Nutrigate</title>
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Outfit:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <style>
+        :root {
+            --primary: #215027;
+            --secondary: #f0edc7;
+            --text-dark: #2c3e50;
+            --text-light: #6c757d;
+            --success: #28a745;
+            --white: #ffffff;
+            --light-gray: #f8f9fa;
+            --border: #dee2e6;
+            --font-primary: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            font-weight: 400;
+            line-height: 1.6;
+            color: var(--text-dark);
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: 2.5rem; font-weight: 700; }
+        h2 { font-size: 2rem; font-weight: 600; }
+        h3 { font-size: 1.75rem; font-weight: 600; }
+        h4 { font-size: 1.5rem; font-weight: 500; }
+        h5 { font-size: 1.25rem; font-weight: 500; }
+        h6 { font-size: 1rem; font-weight: 500; }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--primary);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0;
+            height: 70px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            height: 100%;
+        }
+
+        .logo img,
+        .logo svg {
+            height: 50px;
+            width: auto;
+            max-width: 180px;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1rem;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            align-items: center;
+        }
+
+        .nav-links li {
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-family: var(--font-primary);
+            font-weight: 500;
+            font-size: 15px;
+            letter-spacing: 0.2px;
+            transition: all 0.3s;
+            position: relative;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            height: 40px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+            background: var(--secondary);
+        }
+
+        .nav-links a.active {
+            color: var(--white);
+            background: var(--primary);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .mobile-menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary);
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Footer Styles */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--secondary);
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: var(--secondary);
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            font-family: var(--font-primary);
+            font-weight: 500;
+            font-size: 15px;
+            letter-spacing: 0.3px;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: #1a3d20;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(33, 80, 39, 0.3);
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+            color: var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: #e5e2b8;
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: var(--white);
+        }
+
+        .btn-whatsapp:hover {
+            background: #20b858;
+            transform: translateY(-2px);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        /* Alert Messages */
+        .alert {
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 5px;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .alert-success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .alert-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                height: 60px;
+            }
+
+            .logo img, .logo svg {
+                height: 40px;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                flex-direction: column;
+                padding: 1rem;
+                box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+                border-top: 1px solid var(--border);
+                gap: 0.5rem;
+                height: auto;
+            }
+
+            .nav-links li {
+                height: auto;
+                width: 100%;
+            }
+
+            .nav-links a {
+                width: 100%;
+                justify-content: center;
+                height: 45px;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-toggle {
+                display: flex;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Loading Animation */
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 5px solid var(--light-gray);
+            border-top: 5px solid var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 2rem auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+
+    <style>
+    /* Page Hero */
+    .page-hero {
+        background: linear-gradient(135deg, var(--primary), #2d6a35);
+        color: var(--white);
+        padding: 4rem 0;
+        text-align: center;
+    }
+
+    .page-hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        animation: fadeInUp 0.8s ease-out;
+    }
+
+    .page-hero p {
+        font-size: 1.25rem;
+        opacity: 0.95;
+        animation: fadeInUp 0.8s ease-out 0.2s both;
+    }
+
+    /* Blog Section */
+    .blog-section {
+        padding: 4rem 0;
+        background: var(--light-gray);
+    }
+
+    .blog-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+        gap: 2rem;
+        margin-bottom: 3rem;
+    }
+
+    .blog-card {
+        background: var(--white);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        transition: all 0.3s;
+        animation: fadeInUp 0.8s ease-out;
+    }
+
+    .blog-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    }
+
+    .blog-image {
+        height: 250px;
+        background-size: cover;
+        background-position: center;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .blog-image::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.5));
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+
+    .blog-card:hover .blog-image::after {
+        opacity: 1;
+    }
+
+    .blog-content {
+        padding: 2rem;
+    }
+
+    .blog-meta {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1rem;
+        color: var(--text-light);
+        font-size: 0.9rem;
+    }
+
+    .blog-date {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .blog-views {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .blog-title {
+        color: var(--primary);
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        line-height: 1.3;
+        transition: color 0.3s;
+    }
+
+    .blog-card:hover .blog-title {
+        color: #1a3d20;
+    }
+
+    .blog-excerpt {
+        color: var(--text-dark);
+        line-height: 1.6;
+        margin-bottom: 1.5rem;
+    }
+
+    .read-more-btn {
+        color: var(--primary);
+        text-decoration: none;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: all 0.3s;
+        position: relative;
+    }
+
+    .read-more-btn::after {
+        content: '→';
+        transition: transform 0.3s;
+    }
+
+    .read-more-btn:hover {
+        gap: 12px;
+        color: #1a3d20;
+    }
+
+    .read-more-btn:hover::after {
+        transform: translateX(5px);
+    }
+
+    /* Featured Post */
+    .featured-post {
+        background: var(--white);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        margin-bottom: 3rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        animation: fadeIn 0.8s ease-out;
+    }
+
+    .featured-image {
+        background-size: cover;
+        background-position: center;
+        min-height: 350px;
+    }
+
+    .featured-content {
+        padding: 3rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .featured-badge {
+        background: var(--secondary);
+        color: var(--primary);
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-weight: 600;
+        font-size: 0.85rem;
+        display: inline-block;
+        margin-bottom: 1rem;
+    }
+
+    .featured-title {
+        color: var(--primary);
+        font-size: 2rem;
+        margin-bottom: 1rem;
+        line-height: 1.3;
+    }
+
+    /* Categories Sidebar */
+    .blog-container {
+        display: grid;
+        grid-template-columns: 1fr 300px;
+        gap: 3rem;
+    }
+
+    .sidebar {
+        animation: fadeInRight 0.8s ease-out;
+    }
+
+    .sidebar-widget {
+        background: var(--white);
+        padding: 2rem;
+        border-radius: 15px;
+        margin-bottom: 2rem;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    }
+
+    .sidebar-widget h3 {
+        color: var(--primary);
+        margin-bottom: 1.5rem;
+        padding-bottom: 1rem;
+        border-bottom: 2px solid var(--border);
+    }
+
+    .category-list {
+        list-style: none;
+    }
+
+    .category-list li {
+        margin-bottom: 1rem;
+    }
+
+    .category-list a {
+        color: var(--text-dark);
+        text-decoration: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.5rem;
+        border-radius: 5px;
+        transition: all 0.3s;
+    }
+
+    .category-list a:hover {
+        background: var(--secondary);
+        color: var(--primary);
+        padding-left: 1rem;
+    }
+
+    .category-count {
+        background: var(--light-gray);
+        padding: 2px 8px;
+        border-radius: 10px;
+        font-size: 0.85rem;
+    }
+
+    /* Newsletter Widget */
+    .newsletter-form input {
+        width: 100%;
+        padding: 0.75rem;
+        border: 2px solid var(--border);
+        border-radius: 8px;
+        margin-bottom: 1rem;
+    }
+
+    .newsletter-form button {
+        width: 100%;
+        padding: 0.75rem;
+        background: var(--primary);
+        color: var(--white);
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+    }
+
+    .newsletter-form button:hover {
+        background: #1a3d20;
+        transform: translateY(-2px);
+    }
+
+    /* Pagination */
+    .pagination {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 3rem;
+    }
+
+    .pagination a,
+    .pagination span {
+        padding: 0.5rem 1rem;
+        border: 2px solid var(--border);
+        border-radius: 8px;
+        color: var(--text-dark);
+        text-decoration: none;
+        transition: all 0.3s;
+    }
+
+    .pagination a:hover {
+        background: var(--primary);
+        color: var(--white);
+        border-color: var(--primary);
+    }
+
+    .pagination .active {
+        background: var(--primary);
+        color: var(--white);
+        border-color: var(--primary);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes fadeInRight {
+        from {
+            opacity: 0;
+            transform: translateX(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+        .blog-container {
+            grid-template-columns: 1fr;
+        }
+
+        .sidebar {
+            order: -1;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .page-hero h1 {
+            font-size: 2rem;
+        }
+
+        .blog-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .featured-post {
+            grid-template-columns: 1fr;
+        }
+
+        .featured-content {
+            padding: 2rem;
+        }
+
+        .featured-title {
+            font-size: 1.5rem;
+        }
+    }
+</style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo" title="Nutrigate - Smart Nutrition, Real Results">
+                <img src="images/logo.svg" alt="Nutrigate Logo" onerror="this.style.display='none'; this.parentElement.innerHTML += '<span style=\'font-size: 24px; font-weight: bold; color: #215027;\'>NUTRIGATE</span>';">
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="">Home</a></li>
+                <li><a href="about.html" class="">About</a></li>
+                <li><a href="plans.html" class="">Plans</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+                <li><a href="contact.html" class="">Contact</a></li>
+            </ul>
+
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        
+            <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Nutrition Insights & Tips</h1>
+            <p>Expert advice for your health and wellness journey</p>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section">
+        <div class="container">
+                            <!-- Featured Post (First post on first page) -->
+                                <div class="featured-post">
+                    <div class="featured-image" style="background-image: url('blog-images/01K36Z5H4P1MCJYTYZC21EQ659.html');"></div>
+                    <div class="featured-content">
+                        <span class="featured-badge">Featured Article</span>
+                        <h2 class="featured-title">Effortless Weight Loss: Let Nutrigate Do the Heavy Lifting</h2>
+                        <div class="blog-meta">
+                            <span class="blog-date">
+                                📅 Aug 19, 2025
+                            </span>
+                            <span class="blog-views">
+                                👁 242 views
+                            </span>
+                        </div>
+                        <p class="blog-excerpt">Frustrated by confusing fad diets and unsustainable meal plans? The real secret to weight loss isn&#039;t drastic changes, it&#039;s consistency.</p>
+                        <a href="blog/effortless-weight-loss-nutrigate-heavy-lifting.html" class="read-more-btn">
+                            Read Full Article
+                        </a>
+                    </div>
+                </div>
+            
+            <div class="blog-container">
+                <div>
+                    <!-- Blog Grid -->
+                    <div class="blog-grid">
+                                                    <article class="blog-card">
+                                <div class="blog-image" style="background-image: url('storage/blog-images/01K3FVP8T79ZYFR6D2Z0E5J6H8.jpg');"></div>
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <span class="blog-date">
+                                            📅 Aug 16, 2025
+                                        </span>
+                                        <span class="blog-views">
+                                            👁 205 views
+                                        </span>
+                                    </div>
+                                    <h2 class="blog-title">Beat PCOD Naturally: Nutrigate&#039;s Holistic Approach to Hormone Balance</h2>
+                                    <p class="blog-excerpt">&lt;p&gt;Polycystic Ovary Disease (PCOD) doesn&amp;#039;t just disrupt your cycle, it can sap your energy, challenge your mood, and make healthy living harder.&lt;/p&gt;</p>
+                                    <a href="blog/beat-pcod-naturally-nutrigate-hormone-balance.html" class="read-more-btn">
+                                        Read More
+                                    </a>
+                                </div>
+                            </article>
+                                                    <article class="blog-card">
+                                <div class="blog-image" style="background-image: url('storage/blog-images/01K36Z4F60CCESA9XDHP90GP8A.jpg');"></div>
+                                <div class="blog-content">
+                                    <div class="blog-meta">
+                                        <span class="blog-date">
+                                            📅 Aug 11, 2025
+                                        </span>
+                                        <span class="blog-views">
+                                            👁 160 views
+                                        </span>
+                                    </div>
+                                    <h2 class="blog-title">Supercharge Your Day: How Nutrigate&#039;s Ready Meals Ignite Productivity</h2>
+                                    <p class="blog-excerpt">In today&#039;s high-speed world, time is precious and demands are nonstop. Learn how smart nutrition can boost your productivity.</p>
+                                    <a href="blog/supercharge-your-day-nutrigate-meals-productivity.html" class="read-more-btn">
+                                        Read More
+                                    </a>
+                                </div>
+                            </article>
+                                            </div>
+
+                    <!-- Pagination -->
+                                    </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <!-- Categories Widget -->
+                    <div class="sidebar-widget">
+                        <h3>Categories</h3>
+                        <ul class="category-list">
+                            <li>
+                                <a href="#">
+                                    <span>Weight Loss Tips</span>
+                                    <span class="category-count">5</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>PCOD Management</span>
+                                    <span class="category-count">3</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Healthy Recipes</span>
+                                    <span class="category-count">8</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Diabetes Care</span>
+                                    <span class="category-count">4</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <span>Nutrition Science</span>
+                                    <span class="category-count">6</span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Newsletter Widget -->
+                    <div class="sidebar-widget">
+                        <h3>Stay Updated</h3>
+                        <p style="margin-bottom: 1.5rem; color: var(--text-light);">
+                            Get the latest nutrition tips and exclusive offers delivered to your inbox.
+                        </p>
+                        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Newsletter subscription feature coming soon!');">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit">Subscribe</button>
+                        </form>
+                    </div>
+
+                    <!-- Quick Links Widget -->
+                    <div class="sidebar-widget">
+                        <h3>Quick Links</h3>
+                        <ul style="list-style: none;">
+                            <li style="margin-bottom: 1rem;">
+                                <a href="plans.html" style="color: var(--primary); text-decoration: none;">
+                                    → View Our Meal Plans
+                                </a>
+                            </li>
+                            <li style="margin-bottom: 1rem;">
+                                <a href="contact.html" style="color: var(--primary); text-decoration: none;">
+                                    → Book a Consultation
+                                </a>
+                            </li>
+                            <li style="margin-bottom: 1rem;">
+                                <button onclick="showTermsModal('health consultation', 'https://wa.me/919605533605')" style="color: var(--primary); text-decoration: none; border: none; background: none; cursor: pointer;">
+                                    → WhatsApp Support
+                                </button>
+                            </li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div style="margin-bottom: 1rem;">
+                        <img src="images/logo.svg" alt="Nutrigate" style="height: 50px; filter: brightness(0) invert(1) opacity(0.9);">
+                    </div>
+                    <p>Smart nutrition for busy professionals. Customized meals supporting PCOD care, weight management, and optimal health.</p>
+                    <p style="margin-top: 1rem;">
+                        <strong>Contact:</strong><br>
+                        +91 9605533605<br>
+                        +91 9605533821<br>
+                        hello@nutrigate.in
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="plans.html">Our Plans</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="plans.html">PCOD Diet Plan</a></li>
+                        <li><a href="plans.html">Weight Loss Plans</a></li>
+                        <li><a href="plans.html">Weight Gain Plans</a></li>
+                        <li><a href="plans.html">Diabetic Friendly</a></li>
+                        <li><a href="plans.html">Special Bowls</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Location</h3>
+                    <p>
+                        East Nadakkav, Eranjippalam<br>
+                        CDA Colony Road<br>
+                        Kozhikode - 673011<br>
+                        Kerala, India
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nutrigate. All rights reserved. | Eat Smart, Live Strong</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Terms Modal -->
+    <!-- Terms and Conditions Modal -->
+<div id="termsModal" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); align-items: center; justify-content: center;">
+    <div style="background: white; border-radius: 15px; max-width: 500px; width: 90%; max-height: 80vh; display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+        <!-- Modal Header -->
+        <div style="padding: 1.5rem; border-bottom: 2px solid var(--light-gray); position: relative;">
+            <h2 style="color: var(--primary); margin: 0; font-size: 1.5rem;">Subscription Confirmation</h2>
+            <button onclick="closeTermsModal()" style="position: absolute; right: 1.5rem; top: 50%; transform: translateY(-50%); background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--text-light);">&times;</button>
+        </div>
+        
+        <!-- Modal Body -->
+        <div style="padding: 1.5rem; flex: 1; overflow-y: auto;">
+            <p style="color: var(--text-dark); margin-bottom: 1rem; font-size: 1.1rem;">
+                You are about to contact Nutrigate via WhatsApp <span id="modalPlanName" style="color: var(--primary); font-weight: 600;"></span>
+            </p>
+            
+            <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin-bottom: 1.5rem;">
+                <h3 style="color: var(--primary); font-size: 1.1rem; margin-bottom: 0.5rem;">Important Information:</h3>
+                <ul style="color: var(--text-light); margin: 0.5rem 0; padding-left: 1.5rem;">
+                    <li style="margin-bottom: 0.5rem;">This is a subscription service for dietary meals</li>
+                    <li style="margin-bottom: 0.5rem;">Meals are prepared fresh daily and delivered to your address</li>
+                    <li style="margin-bottom: 0.5rem;">Please consume within the recommended time frame</li>
+                    <li style="margin-bottom: 0.5rem;">Inform us of any allergies or dietary restrictions</li>
+                </ul>
+            </div>
+            
+            <div style="border: 2px solid var(--primary); border-radius: 10px; padding: 1rem; margin-bottom: 1.5rem;">
+                <label style="display: flex; align-items: flex-start; cursor: pointer;">
+                    <input type="checkbox" id="termsCheckbox" style="margin-right: 10px; margin-top: 3px; width: 18px; height: 18px; cursor: pointer;">
+                    <span style="color: var(--text-dark); line-height: 1.5;">
+                        I have read and agree to the 
+                        <a href="terms.html" target="_blank" style="color: var(--primary); text-decoration: underline;">Terms and Conditions</a>
+                        and understand that this is a dietary food service, not medical treatment.
+                    </span>
+                </label>
+            </div>
+        </div>
+        
+        <!-- Modal Footer -->
+        <div style="padding: 1.5rem; border-top: 2px solid var(--light-gray); display: flex; gap: 1rem; justify-content: flex-end;">
+            <button onclick="closeTermsModal()" style="padding: 0.75rem 1.5rem; background: var(--light-gray); color: var(--text-dark); border: none; border-radius: 8px; cursor: pointer; font-weight: 600;">
+                Cancel
+            </button>
+            <button onclick="proceedToWhatsApp()" style="padding: 0.75rem 1.5rem; background: #25D366; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; display: flex; align-items: center; gap: 8px;">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+                Proceed to WhatsApp
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Define functions globally
+    window.showTermsModal = function(context, whatsappUrl) {
+        console.log('showTermsModal called with:', context, whatsappUrl);
+        const modal = document.getElementById('termsModal');
+        const contextElement = document.getElementById('modalPlanName');
+        
+        if (!modal) {
+            console.error('Modal element not found');
+            return;
+        }
+        
+        if (context) {
+            contextElement.textContent = 'for ' + context;
+        } else {
+            contextElement.textContent = '';
+        }
+        
+        modal.dataset.whatsappUrl = whatsappUrl;
+        modal.style.display = 'flex';
+    }
+
+    window.closeTermsModal = function() {
+        const modal = document.getElementById('termsModal');
+        if (modal) {
+            modal.style.display = 'none';
+            const checkbox = document.getElementById('termsCheckbox');
+            if (checkbox) {
+                checkbox.checked = false;
+            }
+        }
+    }
+
+    window.proceedToWhatsApp = function() {
+        const checkbox = document.getElementById('termsCheckbox');
+        const modal = document.getElementById('termsModal');
+        
+        if (!checkbox || !checkbox.checked) {
+            alert('Please agree to the Terms and Conditions to proceed.');
+            return;
+        }
+        
+        const whatsappUrl = modal.dataset.whatsappUrl;
+        if (whatsappUrl) {
+            window.open(whatsappUrl, '_blank');
+            closeTermsModal();
+        }
+    }
+
+    // Wait for DOM to be ready before adding event listeners
+    document.addEventListener('DOMContentLoaded', function() {
+        // Close modal when clicking outside
+        document.addEventListener('click', function(event) {
+            const modal = document.getElementById('termsModal');
+            if (modal && event.target == modal) {
+                closeTermsModal();
+            }
+        });
+    });
+</script>
+    <!-- JavaScript -->
+    <script>
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const nav = document.querySelector('nav');
+            const navLinks = document.getElementById('navLinks');
+            const toggle = document.querySelector('.mobile-menu-toggle');
+
+            if (!nav.contains(event.target) && navLinks.classList.contains('active')) {
+                navLinks.classList.remove('active');
+            }
+        });
+    </script>
+
+    </body>
+
+<!-- Mirrored from www.nutrigate.in/blog by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 11 Mar 2026 07:09:04 GMT -->
+</html>

@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nutrigate - Customized meals for professionals, supporting PCOD care, weight loss, and healthy weight gain.">
+    <title>Nutrigate - Energize Your Mind, Empower Your Health</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            /* Premium Soft Aesthetic Color Palette */
+            --bg-base: #F8F9FA;
+            --surface-color: #FFFFFF;
+            --primary: #194f28;     /* Rich dark green */
+            --primary-light: #2c7a40;
+            --secondary: #F4F1E1;   /* Soft beige */
+            --accent: #E8D399;      /* Warm golden accent */
+            --text-dark: #1A1F1B;
+            --text-muted: #5C6760;
+            
+            --font-primary: 'Plus Jakarta Sans', sans-serif;
+            --font-heading: 'Outfit', sans-serif;
+            
+            --glass-bg: rgba(255, 255, 255, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.5);
+            --shadow-soft: 0 8px 32px rgba(25, 79, 40, 0.08);
+            --shadow-float: 0 20px 40px rgba(0, 0, 0, 0.06);
+            --border-radius-lg: 24px;
+            --border-radius-md: 16px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            color: var(--text-dark);
+            background-color: var(--bg-base);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -0.02em;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Glassmorphic Navbar */
+        header {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: calc(100% - 48px);
+            max-width: 1200px;
+            z-index: 1000;
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-soft);
+            transition: all 0.3s ease;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 72px;
+            padding: 0 24px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            gap: 12px;
+        }
+
+        .logo img {
+            height: 40px;
+            object-fit: contain;
+        }
+        
+        .logo span {
+            font-family: var(--font-heading);
+            font-size: 22px;
+            font-weight: 800;
+            color: var(--primary);
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 15px;
+            position: relative;
+            padding: 8px 0;
+            transition: color 0.3s;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--primary);
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            border-radius: 100px;
+            font-family: var(--font-primary);
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            cursor: pointer;
+            border: none;
+            gap: 8px;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(25, 79, 40, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(25, 79, 40, 0.4);
+            background: var(--primary-light);
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+            color: var(--primary);
+            border: 1px solid rgba(25, 79, 40, 0.1);
+        }
+
+        .btn-secondary:hover {
+            background: #EAE6CD;
+            transform: translateY(-2px);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+        }
+
+        .mobile-menu-toggle span {
+            width: 24px;
+            height: 2px;
+            background: var(--primary);
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 300vh;
+            position: relative;
+            background: radial-gradient(circle at 10% 20%, rgba(244, 241, 225, 0.8) 0%, rgba(248, 249, 250, 1) 100%);
+        }
+
+        .hero-sticky {
+            position: sticky;
+            top: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+            padding-top: 100px;
+        }
+
+        /* Overlay for text legibility over canvas */
+        .hero-sticky::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                90deg, 
+                rgba(248, 249, 250, 0.95) 0%, 
+                rgba(248, 249, 250, 0.7) 40%, 
+                rgba(248, 249, 250, 0.2) 100%
+            );
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Soft Animated Gradient Blob Background */
+        .hero-blob {
+            position: absolute;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(44, 122, 64, 0.15) 0%, rgba(44, 122, 64, 0) 70%);
+            top: -200px;
+            right: -200px;
+            border-radius: 50%;
+            filter: blur(60px);
+            z-index: 0;
+            animation: float 10s ease-in-out infinite alternate;
+        }
+
+        .hero-blob-2 {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(232, 211, 153, 0.3) 0%, rgba(232, 211, 153, 0) 70%);
+            bottom: -100px;
+            left: -100px;
+            border-radius: 50%;
+            filter: blur(60px);
+            z-index: 0;
+            animation: float 12s ease-in-out infinite alternate-reverse;
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(-30px, 30px) scale(1.05); }
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+        }
+
+        .hero-content {
+            max-width: 650px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 6px 16px;
+            background: rgba(44, 122, 64, 0.1);
+            color: var(--primary);
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 24px;
+            border: 1px solid rgba(44, 122, 64, 0.2);
+            letter-spacing: 0.5px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            color: var(--primary);
+            margin-bottom: 24px;
+            line-height: 1.05;
+        }
+
+        .hero h1 span {
+            color: var(--text-dark);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            max-width: 500px;
+        }
+
+        .hero-controls {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        #hero-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            object-fit: cover;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Banner */
+        .banner {
+            background: var(--primary);
+            color: white;
+            padding: 24px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .banner-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            text-align: center;
+            flex-wrap: wrap;
+        }
+        
+        .banner-icon {
+            font-size: 32px;
+            background: rgba(255,255,255,0.1);
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+
+        .banner h3 {
+            font-size: 1.5rem;
+            margin-bottom: 4px;
+            color: var(--secondary);
+        }
+
+        .banner p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* Generic Section Styling */
+        .section-header {
+            text-align: center;
+            margin-bottom: 64px;
+            max-width: 700px;
+            margin-inline: auto;
+        }
+
+        .section-header h2 {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 16px;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+        }
+
+        /* Bento Grid Features */
+        .features {
+            padding: 100px 0;
+            background: var(--bg-base);
+        }
+
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .bento-card {
+            background: var(--surface-color);
+            padding: 40px 32px;
+            border-radius: var(--border-radius-lg);
+            border: 1px solid rgba(0,0,0,0.03);
+            box-shadow: var(--shadow-soft);
+            transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bento-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(232, 211, 153, 0.1), transparent);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .bento-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-float);
+        }
+
+        .bento-card:hover::before {
+            opacity: 1;
+        }
+
+        .bento-icon {
+            font-size: 2.5rem;
+            width: 64px;
+            height: 64px;
+            background: var(--secondary);
+            border-radius: var(--border-radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .bento-card h3 {
+            font-size: 1.4rem;
+            color: var(--primary);
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .bento-card p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Plans Section */
+        .plans {
+            padding: 100px 0;
+            background: linear-gradient(180deg, var(--bg-base) 0%, #FFFFFF 100%);
+        }
+
+        .plans-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            max-width: 900px;
+            margin: 0 auto 80px;
+        }
+
+        .plan-card {
+            background: var(--surface-color);
+            border-radius: var(--border-radius-lg);
+            padding: 40px;
+            border: 1px solid rgba(0,0,0,0.05);
+            box-shadow: var(--shadow-soft);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            transition: all 0.4s;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 24px 48px rgba(25, 79, 40, 0.12);
+            border-color: rgba(25, 79, 40, 0.1);
+        }
+
+        .plan-badge {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--primary);
+            padding: 6px 16px;
+            border-radius: 100px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            align-self: flex-start;
+        }
+        
+        .plan-card.dinner .plan-badge {
+            background: #F1F4FF;
+            color: #1A365D;
+        }
+
+        .plan-card h3 {
+            font-size: 2rem;
+            margin-bottom: 16px;
+        }
+
+        .plan-tags {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+
+        .plan-tag {
+            background: var(--bg-base);
+            padding: 5px 12px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .plan-desc {
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            flex-grow: 1;
+        }
+
+        .plan-price {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 24px;
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+        }
+        
+        .plan-price span {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            font-family: var(--font-primary);
+            font-weight: 500;
+        }
+        
+        .plan-price .original {
+            font-size: 1.25rem;
+            text-decoration: line-through;
+            opacity: 0.5;
+        }
+
+        /* Blog Section */
+        .blog {
+            padding: 100px 0;
+            background: var(--bg-base);
+        }
+
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .blog-card {
+            background: var(--surface-color);
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.4s;
+            border: 1px solid rgba(0,0,0,0.03);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-float);
+        }
+
+        .blog-img {
+            height: 220px;
+            background-size: cover;
+            background-position: center;
+            transition: transform 0.5s ease;
+        }
+        
+        .blog-card:hover .blog-img {
+            transform: scale(1.05);
+        }
+        
+        .blog-img-wrapper {
+            overflow: hidden;
+        }
+
+        .blog-content {
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .blog-date {
+            font-size: 0.85rem;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .blog-content h3 {
+            font-size: 1.3rem;
+            margin-bottom: 16px;
+            line-height: 1.3;
+        }
+
+        .blog-content p {
+            color: var(--text-muted);
+            margin-bottom: 24px;
+            flex-grow: 1;
+            font-size: 0.95rem;
+        }
+
+        .read-more {
+            color: var(--primary);
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: gap 0.3s;
+        }
+
+        .read-more:hover {
+            gap: 12px;
+        }
+
+        /* Soft CTA Section */
+        .cta {
+            padding: 100px 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .cta .container {
+            text-align: center;
+            color: white;
+            position: relative;
+            z-index: 1;
+        }
+
+        .cta h2 {
+            font-size: 3.5rem;
+            margin-bottom: 24px;
+            color: white;
+        }
+
+        .cta p {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-inline: auto;
+        }
+        
+        .cta .btn-primary {
+            background: white;
+            color: var(--primary);
+        }
+        
+        .cta .btn-primary:hover {
+            background: var(--secondary);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Footer */
+        footer {
+            background: #111;
+            color: white;
+            padding: 80px 0 32px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 64px;
+            margin-bottom: 64px;
+        }
+
+        .footer-brand p {
+            color: #888;
+            margin-top: 24px;
+            max-width: 300px;
+        }
+        
+        .footer-brand .logo span {
+            color: white;
+        }
+
+        .footer-col h4 {
+            font-size: 1.2rem;
+            margin-bottom: 24px;
+            color: white;
+        }
+
+        .footer-col ul {
+            list-style: none;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 16px;
+        }
+
+        .footer-col a {
+            color: #888;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-col a:hover {
+            color: var(--accent);
+        }
+
+        .footer-bottom {
+            padding-top: 32px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .hero h1 { font-size: 3.2rem; }
+            .bento-grid { grid-template-columns: repeat(2, 1fr); }
+            .blog-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+        }
+
+        @media (max-width: 768px) {
+            header {
+                width: 100%;
+                top: 0;
+                border-radius: 0;
+                border: none;
+                border-bottom: 1px solid var(--glass-border);
+            }
+            .nav-links {
+                position: fixed;
+                top: 72px;
+                left: 0;
+                width: 100%;
+                background: var(--surface-color);
+                flex-direction: column;
+                padding: 32px;
+                gap: 24px;
+                box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+                clip-path: circle(0% at top right);
+                transition: clip-path 0.5s ease-in-out;
+            }
+            .nav-links.active {
+                clip-path: circle(150% at top right);
+            }
+            .mobile-menu-toggle { display: flex; }
+            
+            .hero-content { padding: 0 20px; text-align: center; }
+            .hero h1 { font-size: 2.8rem; }
+            .hero p { margin: 0 auto 32px; }
+            .hero-controls { justify-content: center; }
+            
+            .bento-grid, .plans-grid, .blog-grid, .footer-grid { grid-template-columns: 1fr; }
+            
+            .section-header h2 { font-size: 2.2rem; }
+            .cta h2 { font-size: 2.5rem; }
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 9999;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.4);
+            backdrop-filter: blur(8px);
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+        
+        .modal.show {
+            display: flex;
+            opacity: 1;
+        }
+        
+        .modal-content {
+            background: var(--surface-color);
+            border-radius: var(--border-radius-lg);
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 24px 48px rgba(0,0,0,0.2);
+            transform: translateY(20px);
+            transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            overflow: hidden;
+        }
+        
+        .modal.show .modal-content {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="Nutrigate Logo" onerror="this.style.display='none';">
+                <span>Nutrigate</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="plans.html">Plans</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-sticky">
+            <div class="hero-blob"></div>
+            <div class="hero-blob-2"></div>
+            <canvas id="hero-canvas"></canvas>
+            
+            <div class="container">
+                <div class="hero-content">
+                    <div class="badge">✨ Real Food. Real Results.</div>
+                    <h1>Fuel Your Day.<br><span>Feel the Difference.</span></h1>
+                    <p>Chef-crafted, nutritious meals delivered fresh to your door. Designed to boost energy, focus, and fit perfectly into your busy lifestyle.</p>
+                    <div class="hero-controls">
+                        <a href="plans.html" class="btn btn-primary">Explore Our Plans</a>
+                        <a href="#how-it-works" class="btn btn-secondary">How It Works</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Banner -->
+    <section class="banner" id="how-it-works">
+        <div class="container banner-inner">
+            <div class="banner-icon">🍽️</div>
+            <div>
+                <h3>How Our Meal Plans Work</h3>
+                <p>Each plan includes <strong>1 healthy meal per day</strong> delivered fresh to your doorstep.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Bento Grid -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Nutrigate?</h2>
+                <p>Science-backed nutrition seamlessly integrated into your daily routine.</p>
+            </div>
+
+            <div class="bento-grid">
+                <div class="bento-card">
+                    <div class="bento-icon">🥗</div>
+                    <h3>Freshly Prepared</h3>
+                    <p>Chef-prepared meals delivered fresh daily, maintaining maximum nutrition and taste without compromise.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-icon">⚖️</div>
+                    <h3>Perfectly Balanced</h3>
+                    <p>Macro-balanced portions precisely designed by certified nutritionists to support optimal health and energy.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-icon">🎯</div>
+                    <h3>Goal-Oriented</h3>
+                    <p>Customized, targeted plans for PCOD, diabetes, weight management, and complete holistic wellness.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-icon">🚀</div>
+                    <h3>Ready to Eat</h3>
+                    <p>No prep, no mess. Just grab, heat, and thrive with our eco-friendly, convenient packaging solutions.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-icon">💚</div>
+                    <h3>Clean Ingredients</h3>
+                    <p>Absolutely no refined sugars, artificial additives, or preservatives—only pure, high-quality nutrition.</p>
+                </div>
+                <div class="bento-card">
+                    <div class="bento-icon">📊</div>
+                    <h3>Track Progress</h3>
+                    <p>Complimentary personalized activity guidance and health tracking with every meal subscription.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Plans -->
+    <section class="plans">
+        <div class="container">
+            <div class="section-header">
+                <h2>Curated Meal Plans</h2>
+                <p>Choose the perfect nutrition strategy tailored for your time of day.</p>
+            </div>
+
+            <div class="plans-grid">
+                <!-- Lunch Plan -->
+                <div class="plan-card">
+                    <span class="plan-badge">☀️ LUNCH</span>
+                    <h3>Healthy Lunch Bowls</h3>
+                    <div class="plan-tags">
+                        <span class="plan-tag">1 Meal / Day</span>
+                        <span class="plan-tag">6 Dish Options</span>
+                    </div>
+                    <p class="plan-desc">Delicious and nutritious lunch bowls packed with proteins, fibers, and essential nutrients to power through your afternoon.</p>
+                    <div class="plan-price">
+                        ₹4,199<span>/month</span>
+                    </div>
+                    <a href="plans/9.html" class="btn btn-primary" style="width: 100%; margin-bottom: 12px;">View Details</a>
+                    <button onclick="showTermsModal('Healthy Lunch Bowls', 'https://wa.me/919605533605?text=I%27m%20interested%20in%20the%20Healthy+Lunch+Bowls%20plan')" class="btn btn-secondary" style="width: 100%;">Subscribe via WhatsApp</button>
+                </div>
+
+                <!-- Dinner Plan -->
+                <div class="plan-card dinner">
+                    <span class="plan-badge">🌙 DINNER</span>
+                    <h3>Wholesome Dinner</h3>
+                    <div class="plan-tags">
+                        <span class="plan-tag">1 Meal / Day</span>
+                        <span class="plan-tag">6 Dish Options</span>
+                    </div>
+                    <p class="plan-desc">Light yet satisfying dinner options curated for a perfect evening meal, aiding digestion and promoting better sleep.</p>
+                    <div class="plan-price">
+                        ₹4,899<span>/month</span> <span class="original">₹5,199</span>
+                    </div>
+                    <a href="plans/10.html" class="btn btn-primary" style="width: 100%; margin-bottom: 12px; background: #1A365D;">View Details</a>
+                    <button onclick="showTermsModal('Dinner Plan', 'https://wa.me/919605533605?text=I%27m%20interested%20in%20the%20Dinner+Plan%20plan')" class="btn btn-secondary" style="width: 100%;">Subscribe via WhatsApp</button>
+                </div>
+            </div>
+            
+            <div style="text-align: center;">
+                <a href="plans.html" class="btn btn-secondary">View All Dietary Plans</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2>Insights & Wellness</h2>
+                <p>Expert perspectives on modern nutrition, health, and holistic well-being.</p>
+            </div>
+
+            <div class="blog-grid">
+                <div class="blog-card">
+                    <div class="blog-img-wrapper">
+                        <div class="blog-img" style="background-image: url('storage/blog-images/01K36Z5H4P1MCJYTYZC21EQ659.jpg'); background-color: #EAE6CD;"></div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Aug 19, 2025</span>
+                        <h3>Effortless Weight Loss: Let Nutrigate Do the Heavy Lifting</h3>
+                        <p>Frustrated by confusing fad diets? The real secret to weight loss isn't drastic changes, it's consistency and quality.</p>
+                        <a href="blog/effortless-weight-loss-nutrigate-heavy-lifting.html" class="read-more">Read Article <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-img-wrapper">
+                        <div class="blog-img" style="background-image: url('storage/blog-images/01K3FVP8T79ZYFR6D2Z0E5J6H8.jpg'); background-color: #E2E8F0;"></div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Aug 16, 2025</span>
+                        <h3>Beat PCOD Naturally: A Holistic Approach to Hormone Balance</h3>
+                        <p>PCOD doesn't just disrupt your cycle, it challenges your energy. Discover how targeted nutrition shifts the paradigm.</p>
+                        <a href="blog/beat-pcod-naturally-nutrigate-hormone-balance.html" class="read-more">Read Article <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-img-wrapper">
+                        <div class="blog-img" style="background-image: url('storage/blog-images/01K36Z4F60CCESA9XDHP90GP8A.jpg'); background-color: #E6F4EA;"></div>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Aug 11, 2025</span>
+                        <h3>Supercharge Your Day: How Ready Meals Ignite Productivity</h3>
+                        <p>In today's high-speed world, time is precious. Learn how smart, convenient nutrition effortlessly boosts your output.</p>
+                        <a href="blog/supercharge-your-day-nutrigate-meals-productivity.html" class="read-more">Read Article <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 64px;">
+                <a href="blog.html" class="btn btn-secondary">Explore All Insights</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Elevated CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Transform Your Routine Today</h2>
+            <p>Join thousands of top professionals who have reclaimed their time and optimized their health with the Nutrigate standard.</p>
+            <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+                <a href="plans.html" class="btn btn-primary">Start Your Journey</a>
+                <a href="contact.html" class="btn btn-secondary" style="background: transparent; color: white; border-color: rgba(255,255,255,0.3);">Speak with an Expert</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span>Nutrigate</span>
+                    </a>
+                    <p>Premium, science-backed nutrition for high-performing professionals. Tailored meals supporting PCOD care, weight management, and peak holistic health.</p>
+                    <p style="color: #bbb; margin-top: 24px;">
+                        <strong>+91 9605533605</strong><br>
+                        hello@nutrigate.in
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">Our Story</a></li>
+                        <li><a href="plans.html">Dietary Plans</a></li>
+                        <li><a href="blog.html">Journal</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Specialties</h4>
+                    <ul>
+                        <li><a href="plans.html">PCOD Management</a></li>
+                        <li><a href="plans.html">Weight Loss</a></li>
+                        <li><a href="plans.html">Healthy Weight Gain</a></li>
+                        <li><a href="plans.html">Diabetic Friendly</a></li>
+                        <li><a href="plans.html">Executive Bowls</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Visit Us</h4>
+                    <p style="color: #888; line-height: 1.8;">
+                        East Nadakkav, Eranjippalam<br>
+                        CDA Colony Road<br>
+                        Kozhikode - 673011<br>
+                        Kerala, India
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 Nutrigate. All rights reserved. | Crafted for Excellence.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Premium Modal -->
+    <div id="termsModal" class="modal">
+        <div class="modal-content">
+            <div style="padding: 24px 32px; border-bottom: 1px solid rgba(0,0,0,0.05); display: flex; justify-content: space-between; align-items: center;">
+                <h3 style="font-size: 1.4rem; color: var(--text-dark); margin: 0;">Confirm Subscription</h3>
+                <button onclick="closeTermsModal()" style="background: none; border: none; font-size: 1.5rem; color: #999; cursor: pointer;">&times;</button>
+            </div>
+            
+            <div style="padding: 32px;">
+                <p style="margin-bottom: 24px; font-size: 1.1rem;">You are continuing to our WhatsApp advisory for the <strong id="modalPlanName" style="color: var(--primary);"></strong> plan.</p>
+                
+                <div style="background: var(--bg-base); border-radius: 12px; padding: 20px; margin-bottom: 24px;">
+                    <h4 style="color: var(--primary); margin-bottom: 12px; font-size: 1rem;">Brief Guidelines:</h4>
+                    <ul style="color: var(--text-muted); padding-left: 20px; font-size: 0.95rem; line-height: 1.8;">
+                        <li>Meals are crafted fresh daily and delivered directly.</li>
+                        <li>Consume within the specified freshness window.</li>
+                        <li>Kindly notify our team of any allergies via WhatsApp.</li>
+                    </ul>
+                </div>
+                
+                <label style="display: flex; gap: 12px; align-items: flex-start; cursor: pointer; background: rgba(25, 79, 40, 0.03); padding: 16px; border-radius: 12px; border: 1px solid rgba(25, 79, 40, 0.1);">
+                    <input type="checkbox" id="termsCheckbox" style="margin-top: 4px; width: 18px; height: 18px; accent-color: var(--primary);">
+                    <span style="font-size: 0.95rem; color: var(--text-muted);">
+                        I agree to the <a href="terms.html" target="_blank" style="color: var(--primary); font-weight: 500;">Terms & Conditions</a> and understand this is a nutritional service, not medical treatment.
+                    </span>
+                </label>
+            </div>
+            
+            <div style="padding: 24px 32px; background: var(--bg-base); display: flex; gap: 16px; justify-content: flex-end;">
+                <button onclick="closeTermsModal()" class="btn btn-secondary" style="padding: 10px 20px; font-size: 14px;">Cancel</button>
+                <button onclick="proceedToWhatsApp()" class="btn btn-primary" style="padding: 10px 20px; font-size: 14px; background: #25D366; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);">Continue to WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu
+        function toggleMobileMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.style.background = 'rgba(255, 255, 255, 0.9)';
+                header.style.boxShadow = '0 10px 30px rgba(0,0,0,0.08)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.7)';
+                header.style.boxShadow = '0 8px 32px rgba(25, 79, 40, 0.08)';
+            }
+        });
+
+        // Modal Logic
+        function showTermsModal(context, whatsappUrl) {
+            const modal = document.getElementById('termsModal');
+            document.getElementById('modalPlanName').textContent = context;
+            modal.dataset.whatsappUrl = whatsappUrl;
+            
+            // Re-render display logic for transition
+            modal.style.display = 'flex';
+            setTimeout(() => modal.classList.add('show'), 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeTermsModal() {
+            const modal = document.getElementById('termsModal');
+            modal.classList.remove('show');
+            setTimeout(() => {
+                modal.style.display = 'none';
+                document.getElementById('termsCheckbox').checked = false;
+                document.body.style.overflow = 'auto';
+            }, 300);
+        }
+
+        function proceedToWhatsApp() {
+            const checkbox = document.getElementById('termsCheckbox');
+            if (!checkbox.checked) {
+                // Add a simple shake animation to checkbox container
+                checkbox.parentElement.style.transform = 'translateX(-5px)';
+                setTimeout(() => checkbox.parentElement.style.transform = 'translateX(5px)', 100);
+                setTimeout(() => checkbox.parentElement.style.transform = 'translateX(0)', 200);
+                return;
+            }
+            
+            const url = document.getElementById('termsModal').dataset.whatsappUrl;
+            if (url) {
+                window.open(url, '_blank');
+                closeTermsModal();
+            }
+        }
+
+        // Apple-style Scroll Animation Logic
+        const canvas = document.getElementById("hero-canvas");
+        const ctx = canvas.getContext("2d");
+        const heroSection = document.querySelector(".hero");
+
+        // Set canvas resolution
+        canvas.width = 1000;
+        canvas.height = 1000;
+
+        const frameCount = 280;
+        const currentFrame = index => (
+            `hero-animation-frames/ezgif-frame-${index.toString().padStart(3, '0')}.png`
+        );
+
+        const images = [];
+        const imageObj = new Image();
+        
+        // Load first image immediately to display
+        imageObj.src = currentFrame(1);
+        imageObj.onload = () => {
+            canvas.width = imageObj.width;
+            canvas.height = imageObj.height;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.drawImage(imageObj, 0, 0, canvas.width, canvas.height);
+        };
+
+        // Preload rest of the images
+        for (let i = 1; i <= frameCount; i++) {
+            const img = new Image();
+            img.src = currentFrame(i);
+            images.push(img);
+        }
+
+        let targetFrame = 0;
+        let currentRenderedFrame = 0;
+
+        // Handle animation on scroll
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const heroOffsetTop = heroSection.offsetTop;
+            const heroHeight = heroSection.offsetHeight - window.innerHeight; // Scrollable area
+            
+            // Calculate scroll progress within hero section (0 to 1)
+            let scrollProgress = (scrollTop - heroOffsetTop) / heroHeight;
+            
+            if (scrollProgress >= 0 && scrollProgress <= 1) {
+                targetFrame = scrollProgress * (frameCount - 1);
+            } else if (scrollProgress < 0) {
+                targetFrame = 0;
+            } else if (scrollProgress > 1) {
+                targetFrame = frameCount - 1;
+            }
+        });
+
+        // Continuous smooth render loop (Linear Interpolation)
+        function renderLoop() {
+            // Lerp mathematical smoothing formula (0.05 is the stiffness/inertia)
+            currentRenderedFrame += (targetFrame - currentRenderedFrame) * 0.05;
+            
+            const frameIndex = Math.floor(currentRenderedFrame);
+            
+            // Limit bounds to avoid empty frames
+            if (frameIndex >= 0 && frameIndex < frameCount) {
+                updateImage(frameIndex);
+            }
+            
+            requestAnimationFrame(renderLoop);
+        }
+        
+        // Start the continuous rendering loop
+        requestAnimationFrame(renderLoop);
+
+        function updateImage(index) {
+            const img = images[index];
+            if (img && img.complete) {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+            }
+        }
+    </script>
+</body>
+</html>

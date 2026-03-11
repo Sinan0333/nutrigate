@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.nutrigate.in/customized-plan by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 11 Mar 2026 07:09:43 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get personalized nutrition plans designed by expert nutritionists. Includes health monitoring, meal tracking, and 24/7 support.">
+    <title>Customized Nutrition Plans - Nutrigate</title>
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Outfit:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <style>
+        :root {
+            --primary: #215027;
+            --secondary: #f0edc7;
+            --text-dark: #2c3e50;
+            --text-light: #6c757d;
+            --success: #28a745;
+            --white: #ffffff;
+            --light-gray: #f8f9fa;
+            --border: #dee2e6;
+            --font-primary: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            font-weight: 400;
+            line-height: 1.6;
+            color: var(--text-dark);
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: 2.5rem; font-weight: 700; }
+        h2 { font-size: 2rem; font-weight: 600; }
+        h3 { font-size: 1.75rem; font-weight: 600; }
+        h4 { font-size: 1.5rem; font-weight: 500; }
+        h5 { font-size: 1.25rem; font-weight: 500; }
+        h6 { font-size: 1rem; font-weight: 500; }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--primary);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0;
+            height: 70px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            height: 100%;
+        }
+
+        .logo img,
+        .logo svg {
+            height: 50px;
+            width: auto;
+            max-width: 180px;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1rem;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            align-items: center;
+        }
+
+        .nav-links li {
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-family: var(--font-primary);
+            font-weight: 500;
+            font-size: 15px;
+            letter-spacing: 0.2px;
+            transition: all 0.3s;
+            position: relative;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            height: 40px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+            background: var(--secondary);
+        }
+
+        .nav-links a.active {
+            color: var(--white);
+            background: var(--primary);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .mobile-menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary);
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Footer Styles */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--secondary);
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: var(--secondary);
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            font-family: var(--font-primary);
+            font-weight: 500;
+            font-size: 15px;
+            letter-spacing: 0.3px;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: #1a3d20;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(33, 80, 39, 0.3);
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+            color: var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: #e5e2b8;
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: var(--white);
+        }
+
+        .btn-whatsapp:hover {
+            background: #20b858;
+            transform: translateY(-2px);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        /* Alert Messages */
+        .alert {
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 5px;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .alert-success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .alert-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                height: 60px;
+            }
+
+            .logo img, .logo svg {
+                height: 40px;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                flex-direction: column;
+                padding: 1rem;
+                box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+                border-top: 1px solid var(--border);
+                gap: 0.5rem;
+                height: auto;
+            }
+
+            .nav-links li {
+                height: auto;
+                width: 100%;
+            }
+
+            .nav-links a {
+                width: 100%;
+                justify-content: center;
+                height: 45px;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-toggle {
+                display: flex;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Loading Animation */
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 5px solid var(--light-gray);
+            border-top: 5px solid var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 2rem auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+
+    <style>
+    /* Hero Section */
+    .custom-hero {
+        background: linear-gradient(135deg, #4a90e2, #2d6a35);
+        color: var(--white);
+        padding: 4rem 0 3rem;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .custom-hero::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff10" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,165.3C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>') no-repeat bottom;
+        background-size: cover;
+    }
+    
+    .hero-content {
+        position: relative;
+        z-index: 1;
+        text-align: center;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 1rem;
+    }
+    
+    .custom-hero h1 {
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        animation: fadeInUp 0.8s ease-out;
+    }
+    
+    .custom-hero .lead {
+        font-size: 1.1rem;
+        opacity: 0.95;
+        animation: fadeInUp 0.8s ease-out 0.2s both;
+        margin-bottom: 0;
+        line-height: 1.6;
+        max-width: 700px;
+        margin: 0 auto;
+    }
+    
+    /* Features Section */
+    .features-section {
+        padding: 3rem 0;
+        background: #f8f9fa;
+    }
+    
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1rem;
+    }
+    
+    .feature-card {
+        background: var(--white);
+        border-radius: 10px;
+        padding: 1.5rem;
+        text-align: center;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        transition: all 0.3s;
+        border: 1px solid #e9ecef;
+    }
+    
+    .feature-card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        border-color: var(--primary);
+    }
+    
+    .feature-icon {
+        font-size: 2.5rem;
+        margin-bottom: 0.8rem;
+        display: block;
+    }
+    
+    .feature-title {
+        color: var(--primary);
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 0.8rem;
+    }
+    
+    .feature-description {
+        color: #6c757d;
+        line-height: 1.5;
+        font-size: 0.95rem;
+    }
+    
+    /* Process Section */
+    .process-section {
+        padding: 3rem 0;
+        background: var(--white);
+    }
+    
+    .section-header {
+        text-align: center;
+        margin-bottom: 3rem;
+        padding: 0 1rem;
+    }
+    
+    .section-header h2 {
+        color: var(--primary);
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 0.8rem;
+    }
+    
+    .section-header p {
+        color: #6c757d;
+        font-size: 1.05rem;
+    }
+    
+    .process-timeline {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1rem;
+    }
+    
+    .process-steps {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1rem;
+        position: relative;
+        padding-top: 3rem;
+    }
+    
+    .process-steps::before {
+        content: '';
+        position: absolute;
+        top: 25px;
+        left: 10%;
+        right: 10%;
+        height: 2px;
+        background: #e9ecef;
+        z-index: 0;
+    }
+    
+    .process-step {
+        text-align: center;
+        position: relative;
+    }
+    
+    .step-number {
+        width: 50px;
+        height: 50px;
+        background: var(--primary);
+        color: var(--white);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        font-weight: bold;
+        margin: 0 auto 1rem;
+        position: relative;
+        z-index: 2;
+        border: 3px solid white;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    .step-content {
+        padding: 1rem;
+        background: #f8f9fa;
+        border-radius: 10px;
+        border: 1px solid #e9ecef;
+        min-height: 120px;
+    }
+    
+    .step-title {
+        color: var(--primary);
+        font-size: 1.05rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+    }
+    
+    .step-description {
+        color: #6c757d;
+        line-height: 1.4;
+        font-size: 0.85rem;
+    }
+    
+    /* Benefits Section */
+    .benefits-section {
+        padding: 3rem 0;
+        background: #f8f9fa;
+    }
+    
+    .benefits-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        max-width: 1200px;
+        margin: 0 auto;
+        align-items: center;
+        padding: 0 1rem;
+    }
+    
+    .benefits-content h2 {
+        color: var(--primary);
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+    }
+    
+    .benefit-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.8rem;
+        margin-bottom: 1.2rem;
+    }
+    
+    .benefit-check {
+        color: #4CAF50;
+        font-size: 1.3rem;
+        margin-top: 0.1rem;
+    }
+    
+    .benefit-text {
+        flex: 1;
+    }
+    
+    .benefit-text h4 {
+        color: #212529;
+        font-size: 1.05rem;
+        font-weight: 600;
+        margin-bottom: 0.3rem;
+    }
+    
+    .benefit-text p {
+        color: #6c757d;
+        line-height: 1.4;
+        font-size: 0.9rem;
+    }
+    
+    .benefits-image {
+        background: var(--white);
+        border-radius: 15px;
+        padding: 2.5rem;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        text-align: center;
+        border: 1px solid #e9ecef;
+    }
+    
+    .benefits-image img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+    
+    /* CTA Section */
+    .cta-section {
+        padding: 4rem 0;
+        background: var(--primary);
+        color: var(--white);
+        text-align: center;
+    }
+    
+    .cta-content h2 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 0.8rem;
+    }
+    
+    .cta-content p {
+        font-size: 1.1rem;
+        margin-bottom: 1.8rem;
+        opacity: 0.95;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .cta-button {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: #25D366;
+        color: var(--white);
+        padding: 1rem 2rem;
+        border-radius: 50px;
+        font-size: 1.05rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: all 0.3s;
+        box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+    }
+    
+    .cta-button:hover {
+        background: #20b858;
+        transform: translateY(-2px);
+        box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+        color: var(--white);
+        text-decoration: none;
+    }
+    
+    /* FAQ Section */
+    .faq-section {
+        padding: 3rem 0;
+        background: var(--white);
+    }
+    
+    .faq-container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 0 1rem;
+    }
+    
+    .faq-item {
+        background: #f8f9fa;
+        border-radius: 8px;
+        margin-bottom: 0.8rem;
+        overflow: hidden;
+        border: 1px solid #e9ecef;
+    }
+    
+    .faq-question {
+        padding: 1.2rem;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 600;
+        color: #212529;
+        transition: background 0.3s;
+        font-size: 1rem;
+    }
+    
+    .faq-question:hover {
+        background: rgba(0,0,0,0.03);
+    }
+    
+    .faq-answer {
+        padding: 0 1.2rem 1.2rem;
+        color: #6c757d;
+        line-height: 1.5;
+        display: none;
+        font-size: 0.95rem;
+    }
+    
+    .faq-item.active .faq-answer {
+        display: block;
+    }
+    
+    .faq-toggle {
+        font-size: 1.3rem;
+        transition: transform 0.3s;
+        color: var(--primary);
+    }
+    
+    .faq-item.active .faq-toggle {
+        transform: rotate(45deg);
+    }
+    
+    /* Animations */
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    /* Responsive */
+    @media (max-width: 1200px) {
+        .process-steps {
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+        
+        .process-steps::before {
+            display: none;
+        }
+    }
+    
+    @media (max-width: 968px) {
+        .benefits-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .process-steps {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .custom-hero h1 {
+            font-size: 2rem;
+        }
+        
+        .custom-hero .lead {
+            font-size: 1rem;
+        }
+        
+        .features-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .section-header h2 {
+            font-size: 1.75rem;
+        }
+        
+        .process-steps {
+            grid-template-columns: 1fr;
+            gap: 1rem;
+        }
+        
+        .step-content {
+            min-height: auto;
+        }
+    }
+</style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo" title="Nutrigate - Smart Nutrition, Real Results">
+                <img src="images/logo.svg" alt="Nutrigate Logo" onerror="this.style.display='none'; this.parentElement.innerHTML += '<span style=\'font-size: 24px; font-weight: bold; color: #215027;\'>NUTRIGATE</span>';">
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="">Home</a></li>
+                <li><a href="about.html" class="">About</a></li>
+                <li><a href="plans.html" class="">Plans</a></li>
+                <li><a href="blog.html" class="">Blog</a></li>
+                <li><a href="contact.html" class="">Contact</a></li>
+            </ul>
+
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        
+            <!-- Hero Section -->
+    <section class="custom-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Your Personalized Nutrition Journey</h1>
+                <p class="lead">Get a customized meal plan designed by expert nutritionists specifically for your health goals, dietary needs, and lifestyle preferences.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Makes Our Customized Plans Special</h2>
+                <p>Comprehensive support for your health transformation</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">👨‍⚕️</span>
+                    <h3 class="feature-title">Expert Nutritionists</h3>
+                    <p class="feature-description">Work directly with certified nutritionists who understand your unique health needs and create plans tailored specifically for you.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <span class="feature-icon">📊</span>
+                    <h3 class="feature-title">Progress Monitoring</h3>
+                    <p class="feature-description">Regular health check-ins and progress tracking to ensure you're meeting your goals and adjusting plans as needed.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <span class="feature-icon">📸</span>
+                    <h3 class="feature-title">Photo-Based Tracking</h3>
+                    <p class="feature-description">Send photos of your meals for instant feedback and portion control guidance from our nutrition experts.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <span class="feature-icon">💬</span>
+                    <h3 class="feature-title">24/7 WhatsApp Support</h3>
+                    <p class="feature-description">Get instant answers to your questions and continuous support through WhatsApp whenever you need it.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <span class="feature-icon">🎯</span>
+                    <h3 class="feature-title">Goal-Oriented Plans</h3>
+                    <p class="feature-description">Whether it's weight loss, muscle gain, or managing health conditions, your plan is designed for your specific goals.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <span class="feature-icon">🔄</span>
+                    <h3 class="feature-title">Flexible Adjustments</h3>
+                    <p class="feature-description">Plans that adapt to your progress, preferences, and lifestyle changes for sustainable results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Your journey to better health in simple steps</p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="process-steps">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Initial Consultation</h3>
+                            <p class="step-description">Connect with us via WhatsApp for a detailed consultation about your health goals, medical history, and dietary preferences.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Health Assessment</h3>
+                            <p class="step-description">Our nutritionists analyze your current health status, lifestyle, and create a comprehensive nutrition profile.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Customized Plan Creation</h3>
+                            <p class="step-description">Receive your personalized meal plan with specific portions, timings, and food choices tailored to your needs.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Daily Monitoring</h3>
+                            <p class="step-description">Send meal photos, track your progress, and get real-time feedback from your dedicated nutritionist.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h3 class="step-title">Regular Adjustments</h3>
+                            <p class="step-description">Weekly reviews and plan adjustments based on your progress and feedback to ensure optimal results.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+        <div class="container">
+            <div class="benefits-grid">
+                <div class="benefits-content">
+                    <h2>Perfect For Managing</h2>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-check">✓</span>
+                        <div class="benefit-text">
+                            <h4>Weight Management</h4>
+                            <p>Sustainable weight loss or gain with balanced nutrition</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-check">✓</span>
+                        <div class="benefit-text">
+                            <h4>Diabetes & Blood Sugar</h4>
+                            <p>Specialized plans for managing blood glucose levels</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-check">✓</span>
+                        <div class="benefit-text">
+                            <h4>Heart Health</h4>
+                            <p>Heart-healthy meals for cholesterol and blood pressure</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-check">✓</span>
+                        <div class="benefit-text">
+                            <h4>PCOS & Hormonal Balance</h4>
+                            <p>Nutrition plans to support hormonal health</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-check">✓</span>
+                        <div class="benefit-text">
+                            <h4>Sports Nutrition</h4>
+                            <p>Performance-focused plans for athletes and fitness enthusiasts</p>
+                        </div>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <span class="benefit-check">✓</span>
+                        <div class="benefit-text">
+                            <h4>Digestive Health</h4>
+                            <p>Gut-friendly meals for IBS, acid reflux, and other conditions</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="benefits-image">
+                    <div style="font-size: 10rem; color: var(--primary);">🥗</div>
+                    <h3 style="color: var(--primary); margin-top: 1rem;">Healthy & Delicious</h3>
+                    <p style="color: var(--text-light);">Nutritious meals that don't compromise on taste</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about our customized plans</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How is the customized plan different from regular plans?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Customized plans are specifically designed for your unique health profile, medical conditions, and goals. You get personal nutritionist support, meal photo tracking, progress monitoring, and plans that adapt to your needs - features not available in standard plans.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How does the photo tracking work?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Simply take a photo of your meal before eating and send it via WhatsApp. Our nutritionist will review portion sizes, food choices, and provide instant feedback to help you stay on track with your goals.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What kind of monitoring is included?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We monitor your weight changes, body measurements, energy levels, and any health markers relevant to your condition. Weekly check-ins ensure your plan is working effectively and adjustments are made as needed.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I change my plan if it's not working?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! Your plan is fully flexible. Based on your feedback and progress, our nutritionist will make adjustments to ensure the plan works perfectly for your lifestyle and preferences.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How quickly can I start?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>After your initial consultation via WhatsApp, we typically deliver your customized plan within 24-48 hours. You can start your journey immediately after receiving your plan.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Health?</h2>
+                <p>Start your personalized nutrition journey today</p>
+                <button onclick="showTermsModal('customized nutrition plan', 'https://wa.me/919605533605?text=Hi!%20I%27m%20interested%20in%20getting%20a%20customized%20nutrition%20plan.%20Please%20share%20more%20details%20about%20the%20consultation%20process%20and%20pricing.')" 
+                   class="cta-button" style="border: none; cursor: pointer;">
+                    <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                    Get Your Customized Plan on WhatsApp
+                </button>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div style="margin-bottom: 1rem;">
+                        <img src="images/logo.svg" alt="Nutrigate" style="height: 50px; filter: brightness(0) invert(1) opacity(0.9);">
+                    </div>
+                    <p>Smart nutrition for busy professionals. Customized meals supporting PCOD care, weight management, and optimal health.</p>
+                    <p style="margin-top: 1rem;">
+                        <strong>Contact:</strong><br>
+                        +91 9605533605<br>
+                        +91 9605533821<br>
+                        hello@nutrigate.in
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="plans.html">Our Plans</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="plans.html">PCOD Diet Plan</a></li>
+                        <li><a href="plans.html">Weight Loss Plans</a></li>
+                        <li><a href="plans.html">Weight Gain Plans</a></li>
+                        <li><a href="plans.html">Diabetic Friendly</a></li>
+                        <li><a href="plans.html">Special Bowls</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Location</h3>
+                    <p>
+                        East Nadakkav, Eranjippalam<br>
+                        CDA Colony Road<br>
+                        Kozhikode - 673011<br>
+                        Kerala, India
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nutrigate. All rights reserved. | Eat Smart, Live Strong</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Terms Modal -->
+    <!-- Terms and Conditions Modal -->
+<div id="termsModal" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); align-items: center; justify-content: center;">
+    <div style="background: white; border-radius: 15px; max-width: 500px; width: 90%; max-height: 80vh; display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+        <!-- Modal Header -->
+        <div style="padding: 1.5rem; border-bottom: 2px solid var(--light-gray); position: relative;">
+            <h2 style="color: var(--primary); margin: 0; font-size: 1.5rem;">Subscription Confirmation</h2>
+            <button onclick="closeTermsModal()" style="position: absolute; right: 1.5rem; top: 50%; transform: translateY(-50%); background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--text-light);">&times;</button>
+        </div>
+        
+        <!-- Modal Body -->
+        <div style="padding: 1.5rem; flex: 1; overflow-y: auto;">
+            <p style="color: var(--text-dark); margin-bottom: 1rem; font-size: 1.1rem;">
+                You are about to contact Nutrigate via WhatsApp <span id="modalPlanName" style="color: var(--primary); font-weight: 600;"></span>
+            </p>
+            
+            <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin-bottom: 1.5rem;">
+                <h3 style="color: var(--primary); font-size: 1.1rem; margin-bottom: 0.5rem;">Important Information:</h3>
+                <ul style="color: var(--text-light); margin: 0.5rem 0; padding-left: 1.5rem;">
+                    <li style="margin-bottom: 0.5rem;">This is a subscription service for dietary meals</li>
+                    <li style="margin-bottom: 0.5rem;">Meals are prepared fresh daily and delivered to your address</li>
+                    <li style="margin-bottom: 0.5rem;">Please consume within the recommended time frame</li>
+                    <li style="margin-bottom: 0.5rem;">Inform us of any allergies or dietary restrictions</li>
+                </ul>
+            </div>
+            
+            <div style="border: 2px solid var(--primary); border-radius: 10px; padding: 1rem; margin-bottom: 1.5rem;">
+                <label style="display: flex; align-items: flex-start; cursor: pointer;">
+                    <input type="checkbox" id="termsCheckbox" style="margin-right: 10px; margin-top: 3px; width: 18px; height: 18px; cursor: pointer;">
+                    <span style="color: var(--text-dark); line-height: 1.5;">
+                        I have read and agree to the 
+                        <a href="terms.html" target="_blank" style="color: var(--primary); text-decoration: underline;">Terms and Conditions</a>
+                        and understand that this is a dietary food service, not medical treatment.
+                    </span>
+                </label>
+            </div>
+        </div>
+        
+        <!-- Modal Footer -->
+        <div style="padding: 1.5rem; border-top: 2px solid var(--light-gray); display: flex; gap: 1rem; justify-content: flex-end;">
+            <button onclick="closeTermsModal()" style="padding: 0.75rem 1.5rem; background: var(--light-gray); color: var(--text-dark); border: none; border-radius: 8px; cursor: pointer; font-weight: 600;">
+                Cancel
+            </button>
+            <button onclick="proceedToWhatsApp()" style="padding: 0.75rem 1.5rem; background: #25D366; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; display: flex; align-items: center; gap: 8px;">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+                Proceed to WhatsApp
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Define functions globally
+    window.showTermsModal = function(context, whatsappUrl) {
+        console.log('showTermsModal called with:', context, whatsappUrl);
+        const modal = document.getElementById('termsModal');
+        const contextElement = document.getElementById('modalPlanName');
+        
+        if (!modal) {
+            console.error('Modal element not found');
+            return;
+        }
+        
+        if (context) {
+            contextElement.textContent = 'for ' + context;
+        } else {
+            contextElement.textContent = '';
+        }
+        
+        modal.dataset.whatsappUrl = whatsappUrl;
+        modal.style.display = 'flex';
+    }
+
+    window.closeTermsModal = function() {
+        const modal = document.getElementById('termsModal');
+        if (modal) {
+            modal.style.display = 'none';
+            const checkbox = document.getElementById('termsCheckbox');
+            if (checkbox) {
+                checkbox.checked = false;
+            }
+        }
+    }
+
+    window.proceedToWhatsApp = function() {
+        const checkbox = document.getElementById('termsCheckbox');
+        const modal = document.getElementById('termsModal');
+        
+        if (!checkbox || !checkbox.checked) {
+            alert('Please agree to the Terms and Conditions to proceed.');
+            return;
+        }
+        
+        const whatsappUrl = modal.dataset.whatsappUrl;
+        if (whatsappUrl) {
+            window.open(whatsappUrl, '_blank');
+            closeTermsModal();
+        }
+    }
+
+    // Wait for DOM to be ready before adding event listeners
+    document.addEventListener('DOMContentLoaded', function() {
+        // Close modal when clicking outside
+        document.addEventListener('click', function(event) {
+            const modal = document.getElementById('termsModal');
+            if (modal && event.target == modal) {
+                closeTermsModal();
+            }
+        });
+    });
+</script>
+    <!-- JavaScript -->
+    <script>
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const nav = document.querySelector('nav');
+            const navLinks = document.getElementById('navLinks');
+            const toggle = document.querySelector('.mobile-menu-toggle');
+
+            if (!nav.contains(event.target) && navLinks.classList.contains('active')) {
+                navLinks.classList.remove('active');
+            }
+        });
+    </script>
+
+    <script>
+    // FAQ Toggle
+    document.querySelectorAll('.faq-question').forEach(question => {
+        question.addEventListener('click', () => {
+            const item = question.parentElement;
+            item.classList.toggle('active');
+        });
+    });
+    
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+</script>
+</body>
+
+<!-- Mirrored from www.nutrigate.in/customized-plan by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 11 Mar 2026 07:09:43 GMT -->
+</html>

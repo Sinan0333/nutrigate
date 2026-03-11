@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- Mirrored from www.nutrigate.in/plans by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 11 Mar 2026 07:09:03 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=UTF-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Nutrigate&#039;s customized meal plans for PCOD, diabetes, weight loss, weight gain, and optimal health. Affordable weekly and monthly subscriptions.">
+    <title>Our Plans - Nutrigate</title>
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;family=Outfit:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <style>
+        :root {
+            --primary: #215027;
+            --secondary: #f0edc7;
+            --text-dark: #2c3e50;
+            --text-light: #6c757d;
+            --success: #28a745;
+            --white: #ffffff;
+            --light-gray: #f8f9fa;
+            --border: #dee2e6;
+            --font-primary: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            font-weight: 400;
+            line-height: 1.6;
+            color: var(--text-dark);
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        h1 { font-size: 2.5rem; font-weight: 700; }
+        h2 { font-size: 2rem; font-weight: 600; }
+        h3 { font-size: 1.75rem; font-weight: 600; }
+        h4 { font-size: 1.5rem; font-weight: 500; }
+        h5 { font-size: 1.25rem; font-weight: 500; }
+        h6 { font-size: 1rem; font-weight: 500; }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--primary);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0;
+            height: 70px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            height: 100%;
+        }
+
+        .logo img,
+        .logo svg {
+            height: 50px;
+            width: auto;
+            max-width: 180px;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1rem;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            align-items: center;
+        }
+
+        .nav-links li {
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-family: var(--font-primary);
+            font-weight: 500;
+            font-size: 15px;
+            letter-spacing: 0.2px;
+            transition: all 0.3s;
+            position: relative;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            height: 40px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+            background: var(--secondary);
+        }
+
+        .nav-links a.active {
+            color: var(--white);
+            background: var(--primary);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .mobile-menu-toggle span {
+            width: 25px;
+            height: 3px;
+            background: var(--primary);
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        /* Footer Styles */
+        footer {
+            background: var(--primary);
+            color: var(--white);
+            padding: 3rem 0 1rem;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--secondary);
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: var(--secondary);
+        }
+
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+            font-family: var(--font-primary);
+            font-weight: 500;
+            font-size: 15px;
+            letter-spacing: 0.3px;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: #1a3d20;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(33, 80, 39, 0.3);
+        }
+
+        .btn-secondary {
+            background: var(--secondary);
+            color: var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background: #e5e2b8;
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background: #25D366;
+            color: var(--white);
+        }
+
+        .btn-whatsapp:hover {
+            background: #20b858;
+            transform: translateY(-2px);
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        /* Alert Messages */
+        .alert {
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 5px;
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        .alert-success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+
+        .alert-error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav {
+                height: 60px;
+            }
+
+            .logo img, .logo svg {
+                height: 40px;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                flex-direction: column;
+                padding: 1rem;
+                box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+                border-top: 1px solid var(--border);
+                gap: 0.5rem;
+                height: auto;
+            }
+
+            .nav-links li {
+                height: auto;
+                width: 100%;
+            }
+
+            .nav-links a {
+                width: 100%;
+                justify-content: center;
+                height: 45px;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .mobile-menu-toggle {
+                display: flex;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Loading Animation */
+        .loader {
+            width: 50px;
+            height: 50px;
+            border: 5px solid var(--light-gray);
+            border-top: 5px solid var(--primary);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 2rem auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+
+    <style>
+    /* Page Hero */
+    .page-hero {
+        background: linear-gradient(135deg, var(--primary), #2d6a35);
+        color: var(--white);
+        padding: 4rem 0;
+        text-align: center;
+    }
+
+    .page-hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        animation: fadeInUp 0.8s ease-out;
+    }
+
+    .page-hero p {
+        font-size: 1.25rem;
+        opacity: 0.95;
+        animation: fadeInUp 0.8s ease-out 0.2s both;
+    }
+
+    /* Category Tabs */
+    .category-tabs {
+        background: var(--white);
+        padding: 2rem 0;
+        border-bottom: 1px solid var(--border);
+        position: sticky;
+        top: 70px;
+        z-index: 100;
+    }
+
+    .tabs-container {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .tab-btn {
+        padding: 0.75rem 1.5rem;
+        background: var(--light-gray);
+        border: 2px solid transparent;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: all 0.3s;
+        font-weight: 600;
+        color: var(--text-dark);
+    }
+
+    .tab-btn:hover {
+        background: var(--secondary);
+        border-color: var(--primary);
+    }
+
+    .tab-btn.active {
+        background: var(--primary);
+        color: var(--white);
+        border-color: var(--primary);
+    }
+
+    /* Plans Section */
+    .plans-section {
+        padding: 3rem 0;
+        background: var(--light-gray);
+        min-height: 100vh;
+    }
+
+    .category-section {
+        margin-bottom: 3rem;
+        animation: fadeIn 0.8s ease-out;
+    }
+
+    .category-title {
+        color: var(--primary);
+        font-size: 2rem;
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+        border-bottom: 3px solid var(--primary);
+        display: inline-block;
+    }
+
+    .plans-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 2rem;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    @supports (grid-template-columns: repeat(auto-fit, minmax(280px, 1fr))) {
+        .plans-grid {
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr));
+        }
+    }
+
+    .plan-card {
+        background: var(--white);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        transition: all 0.3s;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        max-width: 400px;
+        justify-self: center;
+        width: 100%;
+    }
+
+    .plan-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    }
+    
+    .plan-card a {
+        cursor: pointer;
+    }
+    
+    .plan-header h3 {
+        transition: color 0.3s;
+    }
+    
+    .plan-header a:hover h3 {
+        color: var(--secondary);
+    }
+
+    .plan-image {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        background: linear-gradient(135deg, var(--primary), #2d6a35);
+        display: block;
+    }
+
+    .plan-header {
+        background: linear-gradient(135deg, var(--primary), #2d6a35);
+        color: var(--white);
+        padding: 1.5rem 1.5rem 2rem 1.5rem; /* Adjusted top padding for badges */
+        position: relative;
+        min-height: 150px;
+    }
+
+    .plan-description {
+        font-size: 0.95rem;
+        line-height: 1.5;
+        color: rgba(255, 255, 255, 0.95);
+        margin-top: 0.5rem;
+    }
+
+    .plan-description p {
+        margin: 0;
+    }
+
+    .plan-header h3 {
+        font-size: 1.4rem;
+        margin-bottom: 0.5rem;
+        padding-right: 100px; /* Space for right badge */
+        padding-left: 0; /* Remove left padding since badge is absolutely positioned */
+        margin-top: 2.5rem; /* Add top margin to avoid overlapping with meal type badge */
+        line-height: 1.3;
+    }
+
+    .plan-header p {
+        opacity: 0.9;
+        font-size: 0.95rem;
+        padding-right: 40px;
+    }
+
+    .offer-badge {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+        background: var(--secondary);
+        color: var(--primary);
+        padding: 5px 10px;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 0.7rem;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        white-space: nowrap;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .meal-type-badge {
+        position: absolute;
+        top: 0.75rem;
+        left: 1rem;
+        background: rgba(255, 255, 255, 0.95);
+        color: var(--primary);
+        padding: 4px 10px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 0.65rem;
+        letter-spacing: 0.3px;
+        text-transform: uppercase;
+        white-space: nowrap;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        z-index: 2;
+    }
+
+    .plan-body {
+        padding: 1.5rem;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+
+    .pricing-section {
+    }
+
+    .price-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1rem;
+        padding: 1rem;
+        background: var(--light-gray);
+        border-radius: 10px;
+    }
+
+    .price-label {
+        font-weight: 600;
+        color: var(--text-dark);
+    }
+
+    .price-value {
+        display: flex;
+        align-items: baseline;
+        gap: 10px;
+    }
+
+    .price-current {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: var(--primary);
+    }
+
+    .price-original {
+        text-decoration: line-through;
+        color: var(--text-light);
+        font-size: 1.1rem;
+    }
+
+    .subscribe-btn {
+        width: 100%;
+        padding: 1rem;
+        background: #25D366;
+        color: var(--white);
+        border: none;
+        border-radius: 10px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 1.5rem;
+    }
+
+    .subscribe-btn:hover {
+        background: #20b858;
+        transform: translateY(-2px);
+    }
+
+    /* Features Section */
+    .features-banner {
+        background: var(--primary);
+        color: var(--white);
+        padding: 3rem 0;
+        margin: 4rem 0;
+    }
+
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 2rem;
+        text-align: center;
+    }
+
+    .feature {
+        animation: fadeInUp 0.8s ease-out;
+    }
+
+    .feature-icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .feature h4 {
+        margin-bottom: 0.5rem;
+        color: var(--secondary);
+    }
+
+    .feature p {
+        opacity: 0.9;
+        font-size: 0.95rem;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .page-hero h1 {
+            font-size: 2rem;
+        }
+
+        .plans-grid {
+            grid-template-columns: 1fr;
+            padding: 0 1rem;
+        }
+        .plan-card {
+            max-width: 100%;
+        }
+
+        .plan-image {
+            aspect-ratio: 1 / 1;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .plan-header {
+            padding: 1.25rem;
+            min-height: auto;
+        }
+
+        .plan-header h3 {
+            font-size: 1.2rem;
+            padding-right: 0;
+            padding-left: 0;
+            margin-top: 0;
+            margin-bottom: 0.5rem;
+        }
+
+        .offer-badge,
+        .meal-type-badge {
+            position: static;
+            display: inline-block;
+            margin-bottom: 0.75rem;
+            margin-right: 0.5rem;
+        }
+
+        .plan-header p {
+            padding-right: 0;
+            font-size: 0.9rem;
+        }
+        
+        .plan-body {
+            padding: 1.25rem;
+        }
+        
+        .price-row {
+            padding: 0.75rem;
+        }
+        
+        .price-current {
+            font-size: 1.3rem;
+        }
+        
+        .subscribe-btn {
+            font-size: 1rem;
+            padding: 0.9rem;
+        }
+
+        .category-tabs {
+            top: 60px;
+            padding: 1rem 0;
+            overflow-x: auto;
+        }
+
+        .tabs-container {
+            padding: 0 1rem;
+            flex-wrap: nowrap;
+            justify-content: flex-start;
+            overflow-x: auto;
+            scrollbar-width: thin;
+            -webkit-overflow-scrolling: touch;
+            padding-bottom: 0.5rem;
+        }
+
+        .tabs-container::-webkit-scrollbar {
+            height: 6px;
+        }
+
+        .tabs-container::-webkit-scrollbar-track {
+            background: var(--light-gray);
+            border-radius: 3px;
+        }
+
+        .tabs-container::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 3px;
+        }
+
+        .tab-btn {
+            font-size: 0.9rem;
+            padding: 0.5rem 1rem;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+    }
+</style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="container">
+            <a href="index.html" class="logo" title="Nutrigate - Smart Nutrition, Real Results">
+                <img src="images/logo.svg" alt="Nutrigate Logo" onerror="this.style.display='none'; this.parentElement.innerHTML += '<span style=\'font-size: 24px; font-weight: bold; color: #215027;\'>NUTRIGATE</span>';">
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="">Home</a></li>
+                <li><a href="about.html" class="">About</a></li>
+                <li><a href="plans.html" class="active">Plans</a></li>
+                <li><a href="blog.html" class="">Blog</a></li>
+                <li><a href="contact.html" class="">Contact</a></li>
+            </ul>
+
+            <div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        
+            <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Choose Your Perfect Plan</h1>
+            <p>Customized meal plans designed for your unique health goals</p>
+        </div>
+    </section>
+
+    <!-- Category Tabs -->
+    <section class="category-tabs">
+        <div class="container">
+            <div class="tabs-container">
+                <button class="tab-btn active" onclick="filterCategory('all')">All Plans</button>
+                                                    <button class="tab-btn" onclick="filterCategory('lunch')">
+                        ☀️ Lunch Plans (1)
+                    </button>
+                                                    <button class="tab-btn" onclick="filterCategory('dinner')">
+                        🌙 Dinner Plans (1)
+                    </button>
+                                            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section class="plans-section">
+        <div class="container">
+                                                <div class="category-section" data-category="dinner">
+                        <h2 class="category-title">
+                                                                🌙 Dinner Plans
+                                                            </h2>
+                        <div class="plans-grid">
+                                                            <div class="plan-card" data-meal-type="dinner">
+                                <div class="plan-header">
+                                    <span class="meal-type-badge">
+                                                                                        🌙
+                                                                                        DINNER
+                                    </span>
+                                    <a href="plans/10.html" style="text-decoration: none; color: inherit;">
+                                        <h3>Dinner Plan</h3>
+                                    </a>
+                                    <div class="plan-description">
+                                        <p></p>
+                                        <div style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.3);">
+                                            <div style="font-size: 0.9rem; margin-bottom: 0.3rem; opacity: 0.95;">
+                                                <strong>✓ 1 Dinner per day</strong>
+                                            </div>
+                                            <div style="font-size: 0.85rem; opacity: 0.9; margin-bottom: 0.2rem;">
+                                                                                            </div>
+                                                                                            <div style="font-size: 0.85rem; opacity: 0.9;">
+                                                    ✓ 6 rotating dishes to choose from
+                                                </div>
+                                                                                    </div>
+                                    </div>
+                                                                            <span class="offer-badge">SPECIAL OFFER</span>
+                                                                    </div>
+                                
+                                <div class="plan-body">
+                                    <div class="pricing-section">
+                                        <div class="price-row">
+                                            <span class="price-label">
+                                                Monthly Plan<br>
+                                                <small style="font-weight: normal; font-size: 0.8rem; color: var(--text-light);">1 Dinner per day</small>
+                                            </span>
+                                            <div class="price-value">
+                                                <span class="price-current">₹4,899</span>
+                                                                                                    <span class="price-original">₹5,199</span>
+                                                                                            </div>
+                                        </div>
+                                        
+                                        <div class="price-row">
+                                            <span class="price-label">
+                                                Weekly Plan<br>
+                                                <small style="font-weight: normal; font-size: 0.8rem; color: var(--text-light);">1 Dinner per day</small>
+                                            </span>
+                                            <div class="price-value">
+                                                <span class="price-current">₹1,299</span>
+                                                                                                    <span class="price-original">₹1,499</span>
+                                                                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <a href="plans/10.html" 
+                                       class="btn btn-primary" 
+                                       style="width: 100%; margin-bottom: 10px;">
+                                        View Details & Dishes
+                                    </a>
+                                    
+                                    <button onclick="showTermsModal('Dinner Plan', 'https://wa.me/919605533605?text=Hi!%20I%27m%20interested%20in%20the%20Dinner+Plan%20plan.%20Please%20provide%20more%20details.')" 
+                                       class="subscribe-btn">
+                                        <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                                        </svg>
+                                        Subscribe via WhatsApp
+                                    </button>
+                                </div>
+                            </div>
+                                                    </div>
+                    </div>
+                                    <div class="category-section" data-category="lunch">
+                        <h2 class="category-title">
+                                                                ☀️ Lunch Plans
+                                                            </h2>
+                        <div class="plans-grid">
+                                                            <div class="plan-card" data-meal-type="lunch">
+                                <div class="plan-header">
+                                    <span class="meal-type-badge">
+                                                                                        ☀️
+                                                                                        LUNCH
+                                    </span>
+                                    <a href="plans/9.html" style="text-decoration: none; color: inherit;">
+                                        <h3>Healthy Lunch Bowls</h3>
+                                    </a>
+                                    <div class="plan-description">
+                                        <p>Delicious and nutritious lunch bowls packed with proteins, fibers and essential nutrients</p>
+                                        <div style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid rgba(255,255,255,0.3);">
+                                            <div style="font-size: 0.9rem; margin-bottom: 0.3rem; opacity: 0.95;">
+                                                <strong>✓ 1 Lunch per day</strong>
+                                            </div>
+                                            <div style="font-size: 0.85rem; opacity: 0.9; margin-bottom: 0.2rem;">
+                                                                                                    🕐 Delivery: 11:30 AM - 3:30 PM
+                                                                                            </div>
+                                                                                            <div style="font-size: 0.85rem; opacity: 0.9;">
+                                                    ✓ 6 rotating dishes to choose from
+                                                </div>
+                                                                                    </div>
+                                    </div>
+                                                                    </div>
+                                
+                                <div class="plan-body">
+                                    <div class="pricing-section">
+                                        <div class="price-row">
+                                            <span class="price-label">
+                                                Monthly Plan<br>
+                                                <small style="font-weight: normal; font-size: 0.8rem; color: var(--text-light);">1 Lunch per day</small>
+                                            </span>
+                                            <div class="price-value">
+                                                <span class="price-current">₹4,199</span>
+                                                                                            </div>
+                                        </div>
+                                        
+                                        <div class="price-row">
+                                            <span class="price-label">
+                                                Weekly Plan<br>
+                                                <small style="font-weight: normal; font-size: 0.8rem; color: var(--text-light);">1 Lunch per day</small>
+                                            </span>
+                                            <div class="price-value">
+                                                <span class="price-current">₹1,099</span>
+                                                                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <a href="plans/9.html" 
+                                       class="btn btn-primary" 
+                                       style="width: 100%; margin-bottom: 10px;">
+                                        View Details & Dishes
+                                    </a>
+                                    
+                                    <button onclick="showTermsModal('Healthy Lunch Bowls', 'https://wa.me/919605533605?text=Hi!%20I%27m%20interested%20in%20the%20Healthy+Lunch+Bowls%20plan.%20Please%20provide%20more%20details.')" 
+                                       class="subscribe-btn">
+                                        <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                                        </svg>
+                                        Subscribe via WhatsApp
+                                    </button>
+                                </div>
+                            </div>
+                                                    </div>
+                    </div>
+                                    </div>
+    </section>
+
+    <!-- Features Banner -->
+    <section class="features-banner">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">🚚</div>
+                    <h4>Free Delivery</h4>
+                    <p>Daily fresh meal delivered to your doorstep</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⏰</div>
+                    <h4>Timely Delivery</h4>
+                    <p>Breakfast: 6:30-10:00 AM<br>Lunch: 11:30 AM-3:30 PM</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">👨‍⚕️</div>
+                    <h4>Expert Nutritionists</h4>
+                    <p>Plans designed by certified professionals</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💰</div>
+                    <h4>Earn Rewards</h4>
+                    <p>Points redeemable as cash or crypto</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section style="padding: 4rem 0; background: var(--white); text-align: center;">
+        <div class="container">
+            <h2 style="color: var(--primary); font-size: 2.5rem; margin-bottom: 1rem;">
+                Need a Custom Plan?
+            </h2>
+            <p style="color: var(--text-light); font-size: 1.1rem; margin-bottom: 2rem;">
+                We can create a personalized meal plan based on your specific requirements
+            </p>
+            <a href="contact.html" class="btn btn-primary">Contact Our Nutritionists</a>
+        </div>
+    </section>
+
+    <!-- Terms and Conditions Modal -->
+<div id="termsModal" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); align-items: center; justify-content: center;">
+    <div style="background: white; border-radius: 15px; max-width: 500px; width: 90%; max-height: 80vh; display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+        <!-- Modal Header -->
+        <div style="padding: 1.5rem; border-bottom: 2px solid var(--light-gray); position: relative;">
+            <h2 style="color: var(--primary); margin: 0; font-size: 1.5rem;">Subscription Confirmation</h2>
+            <button onclick="closeTermsModal()" style="position: absolute; right: 1.5rem; top: 50%; transform: translateY(-50%); background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--text-light);">&times;</button>
+        </div>
+        
+        <!-- Modal Body -->
+        <div style="padding: 1.5rem; flex: 1; overflow-y: auto;">
+            <p style="color: var(--text-dark); margin-bottom: 1rem; font-size: 1.1rem;">
+                You are about to contact Nutrigate via WhatsApp <span id="modalPlanName" style="color: var(--primary); font-weight: 600;"></span>
+            </p>
+            
+            <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin-bottom: 1.5rem;">
+                <h3 style="color: var(--primary); font-size: 1.1rem; margin-bottom: 0.5rem;">Important Information:</h3>
+                <ul style="color: var(--text-light); margin: 0.5rem 0; padding-left: 1.5rem;">
+                    <li style="margin-bottom: 0.5rem;">This is a subscription service for dietary meals</li>
+                    <li style="margin-bottom: 0.5rem;">Meals are prepared fresh daily and delivered to your address</li>
+                    <li style="margin-bottom: 0.5rem;">Please consume within the recommended time frame</li>
+                    <li style="margin-bottom: 0.5rem;">Inform us of any allergies or dietary restrictions</li>
+                </ul>
+            </div>
+            
+            <div style="border: 2px solid var(--primary); border-radius: 10px; padding: 1rem; margin-bottom: 1.5rem;">
+                <label style="display: flex; align-items: flex-start; cursor: pointer;">
+                    <input type="checkbox" id="termsCheckbox" style="margin-right: 10px; margin-top: 3px; width: 18px; height: 18px; cursor: pointer;">
+                    <span style="color: var(--text-dark); line-height: 1.5;">
+                        I have read and agree to the 
+                        <a href="terms.html" target="_blank" style="color: var(--primary); text-decoration: underline;">Terms and Conditions</a>
+                        and understand that this is a dietary food service, not medical treatment.
+                    </span>
+                </label>
+            </div>
+        </div>
+        
+        <!-- Modal Footer -->
+        <div style="padding: 1.5rem; border-top: 2px solid var(--light-gray); display: flex; gap: 1rem; justify-content: flex-end;">
+            <button onclick="closeTermsModal()" style="padding: 0.75rem 1.5rem; background: var(--light-gray); color: var(--text-dark); border: none; border-radius: 8px; cursor: pointer; font-weight: 600;">
+                Cancel
+            </button>
+            <button onclick="proceedToWhatsApp()" style="padding: 0.75rem 1.5rem; background: #25D366; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; display: flex; align-items: center; gap: 8px;">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+                Proceed to WhatsApp
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Define functions globally
+    window.showTermsModal = function(context, whatsappUrl) {
+        console.log('showTermsModal called with:', context, whatsappUrl);
+        const modal = document.getElementById('termsModal');
+        const contextElement = document.getElementById('modalPlanName');
+        
+        if (!modal) {
+            console.error('Modal element not found');
+            return;
+        }
+        
+        if (context) {
+            contextElement.textContent = 'for ' + context;
+        } else {
+            contextElement.textContent = '';
+        }
+        
+        modal.dataset.whatsappUrl = whatsappUrl;
+        modal.style.display = 'flex';
+    }
+
+    window.closeTermsModal = function() {
+        const modal = document.getElementById('termsModal');
+        if (modal) {
+            modal.style.display = 'none';
+            const checkbox = document.getElementById('termsCheckbox');
+            if (checkbox) {
+                checkbox.checked = false;
+            }
+        }
+    }
+
+    window.proceedToWhatsApp = function() {
+        const checkbox = document.getElementById('termsCheckbox');
+        const modal = document.getElementById('termsModal');
+        
+        if (!checkbox || !checkbox.checked) {
+            alert('Please agree to the Terms and Conditions to proceed.');
+            return;
+        }
+        
+        const whatsappUrl = modal.dataset.whatsappUrl;
+        if (whatsappUrl) {
+            window.open(whatsappUrl, '_blank');
+            closeTermsModal();
+        }
+    }
+
+    // Wait for DOM to be ready before adding event listeners
+    document.addEventListener('DOMContentLoaded', function() {
+        // Close modal when clicking outside
+        document.addEventListener('click', function(event) {
+            const modal = document.getElementById('termsModal');
+            if (modal && event.target == modal) {
+                closeTermsModal();
+            }
+        });
+    });
+</script>    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div style="margin-bottom: 1rem;">
+                        <img src="images/logo.svg" alt="Nutrigate" style="height: 50px; filter: brightness(0) invert(1) opacity(0.9);">
+                    </div>
+                    <p>Smart nutrition for busy professionals. Customized meals supporting PCOD care, weight management, and optimal health.</p>
+                    <p style="margin-top: 1rem;">
+                        <strong>Contact:</strong><br>
+                        +91 9605533605<br>
+                        +91 9605533821<br>
+                        hello@nutrigate.in
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="plans.html">Our Plans</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="plans.html">PCOD Diet Plan</a></li>
+                        <li><a href="plans.html">Weight Loss Plans</a></li>
+                        <li><a href="plans.html">Weight Gain Plans</a></li>
+                        <li><a href="plans.html">Diabetic Friendly</a></li>
+                        <li><a href="plans.html">Special Bowls</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Location</h3>
+                    <p>
+                        East Nadakkav, Eranjippalam<br>
+                        CDA Colony Road<br>
+                        Kozhikode - 673011<br>
+                        Kerala, India
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nutrigate. All rights reserved. | Eat Smart, Live Strong</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Terms Modal -->
+    <!-- Terms and Conditions Modal -->
+<div id="termsModal" style="display: none; position: fixed; z-index: 9999; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); align-items: center; justify-content: center;">
+    <div style="background: white; border-radius: 15px; max-width: 500px; width: 90%; max-height: 80vh; display: flex; flex-direction: column; box-shadow: 0 10px 30px rgba(0,0,0,0.3);">
+        <!-- Modal Header -->
+        <div style="padding: 1.5rem; border-bottom: 2px solid var(--light-gray); position: relative;">
+            <h2 style="color: var(--primary); margin: 0; font-size: 1.5rem;">Subscription Confirmation</h2>
+            <button onclick="closeTermsModal()" style="position: absolute; right: 1.5rem; top: 50%; transform: translateY(-50%); background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--text-light);">&times;</button>
+        </div>
+        
+        <!-- Modal Body -->
+        <div style="padding: 1.5rem; flex: 1; overflow-y: auto;">
+            <p style="color: var(--text-dark); margin-bottom: 1rem; font-size: 1.1rem;">
+                You are about to contact Nutrigate via WhatsApp <span id="modalPlanName" style="color: var(--primary); font-weight: 600;"></span>
+            </p>
+            
+            <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin-bottom: 1.5rem;">
+                <h3 style="color: var(--primary); font-size: 1.1rem; margin-bottom: 0.5rem;">Important Information:</h3>
+                <ul style="color: var(--text-light); margin: 0.5rem 0; padding-left: 1.5rem;">
+                    <li style="margin-bottom: 0.5rem;">This is a subscription service for dietary meals</li>
+                    <li style="margin-bottom: 0.5rem;">Meals are prepared fresh daily and delivered to your address</li>
+                    <li style="margin-bottom: 0.5rem;">Please consume within the recommended time frame</li>
+                    <li style="margin-bottom: 0.5rem;">Inform us of any allergies or dietary restrictions</li>
+                </ul>
+            </div>
+            
+            <div style="border: 2px solid var(--primary); border-radius: 10px; padding: 1rem; margin-bottom: 1.5rem;">
+                <label style="display: flex; align-items: flex-start; cursor: pointer;">
+                    <input type="checkbox" id="termsCheckbox" style="margin-right: 10px; margin-top: 3px; width: 18px; height: 18px; cursor: pointer;">
+                    <span style="color: var(--text-dark); line-height: 1.5;">
+                        I have read and agree to the 
+                        <a href="terms.html" target="_blank" style="color: var(--primary); text-decoration: underline;">Terms and Conditions</a>
+                        and understand that this is a dietary food service, not medical treatment.
+                    </span>
+                </label>
+            </div>
+        </div>
+        
+        <!-- Modal Footer -->
+        <div style="padding: 1.5rem; border-top: 2px solid var(--light-gray); display: flex; gap: 1rem; justify-content: flex-end;">
+            <button onclick="closeTermsModal()" style="padding: 0.75rem 1.5rem; background: var(--light-gray); color: var(--text-dark); border: none; border-radius: 8px; cursor: pointer; font-weight: 600;">
+                Cancel
+            </button>
+            <button onclick="proceedToWhatsApp()" style="padding: 0.75rem 1.5rem; background: #25D366; color: white; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; display: flex; align-items: center; gap: 8px;">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+                Proceed to WhatsApp
+            </button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Define functions globally
+    window.showTermsModal = function(context, whatsappUrl) {
+        console.log('showTermsModal called with:', context, whatsappUrl);
+        const modal = document.getElementById('termsModal');
+        const contextElement = document.getElementById('modalPlanName');
+        
+        if (!modal) {
+            console.error('Modal element not found');
+            return;
+        }
+        
+        if (context) {
+            contextElement.textContent = 'for ' + context;
+        } else {
+            contextElement.textContent = '';
+        }
+        
+        modal.dataset.whatsappUrl = whatsappUrl;
+        modal.style.display = 'flex';
+    }
+
+    window.closeTermsModal = function() {
+        const modal = document.getElementById('termsModal');
+        if (modal) {
+            modal.style.display = 'none';
+            const checkbox = document.getElementById('termsCheckbox');
+            if (checkbox) {
+                checkbox.checked = false;
+            }
+        }
+    }
+
+    window.proceedToWhatsApp = function() {
+        const checkbox = document.getElementById('termsCheckbox');
+        const modal = document.getElementById('termsModal');
+        
+        if (!checkbox || !checkbox.checked) {
+            alert('Please agree to the Terms and Conditions to proceed.');
+            return;
+        }
+        
+        const whatsappUrl = modal.dataset.whatsappUrl;
+        if (whatsappUrl) {
+            window.open(whatsappUrl, '_blank');
+            closeTermsModal();
+        }
+    }
+
+    // Wait for DOM to be ready before adding event listeners
+    document.addEventListener('DOMContentLoaded', function() {
+        // Close modal when clicking outside
+        document.addEventListener('click', function(event) {
+            const modal = document.getElementById('termsModal');
+            if (modal && event.target == modal) {
+                closeTermsModal();
+            }
+        });
+    });
+</script>
+    <!-- JavaScript -->
+    <script>
+        function toggleMobileMenu() {
+            const navLinks = document.getElementById('navLinks');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const nav = document.querySelector('nav');
+            const navLinks = document.getElementById('navLinks');
+            const toggle = document.querySelector('.mobile-menu-toggle');
+
+            if (!nav.contains(event.target) && navLinks.classList.contains('active')) {
+                navLinks.classList.remove('active');
+            }
+        });
+    </script>
+
+    <script>
+    function filterCategory(category) {
+        const tabs = document.querySelectorAll('.tab-btn');
+        const sections = document.querySelectorAll('.category-section');
+
+        // Update active tab
+        tabs.forEach(tab => {
+            tab.classList.remove('active');
+            if (category === 'all' && tab.textContent.includes('All Plans')) {
+                tab.classList.add('active');
+            } else if (tab.textContent.toLowerCase().includes(category)) {
+                tab.classList.add('active');
+            }
+        });
+
+        // Show/hide sections
+        sections.forEach(section => {
+            if (category === 'all') {
+                section.style.display = 'block';
+            } else {
+                const sectionCategory = section.getAttribute('data-category');
+                section.style.display = sectionCategory === category ? 'block' : 'none';
+            }
+        });
+
+        // Smooth scroll to top of plans section
+        if (category !== 'all') {
+            const plansSection = document.querySelector('.plans-section');
+            if (plansSection) {
+                plansSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+    }
+
+</script>
+</body>
+
+<!-- Mirrored from www.nutrigate.in/plans by HTTrack Website Copier/3.x [XR&CO'2014], Wed, 11 Mar 2026 07:09:03 GMT -->
+</html>
